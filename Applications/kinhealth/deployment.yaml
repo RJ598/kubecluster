@@ -16,7 +16,7 @@ spec:
       containers:
         - name: kinhealth
           image: rj598/kinhealth:latest
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always
 
           ports:
             - name: http
